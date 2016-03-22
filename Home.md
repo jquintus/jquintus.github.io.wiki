@@ -9,8 +9,10 @@
 
 # DNS
 
-| Type          | Host | IP             | Owner     | Status                       |
-| ------------- |:----:|:-------------- |:--------- | ----------------------------:|
-| A Record      |   @  | 192.30.252.153 | GitHub    | Removed in favor of KloudSec |
-| A Record      |   @  | 192.30.252.154 | GitHub    | Removed in favor of KloudSec |
-| A Record      |   @  | 103.203.90.2   | Kloud Sec | Active                       |
+| Type          | Host | IP/Target          | Owner     | Status                       |
+| ------------- |:----:|:------------------ |:--------- | ----------------------------:|
+| A Record      |   @  | 192.30.252.153     | GitHub    | Removed in favor of KloudSec |
+| A Record      |   @  | 192.30.252.154     | GitHub    | Removed in favor of KloudSec |
+| CNAME         | WWW  | jquintus.github.io | GitHub    | Active                       |
+| A Record      |   @  | 103.203.90.2       | Kloud Sec | Active                       |
+

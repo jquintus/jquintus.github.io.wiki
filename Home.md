@@ -7,7 +7,7 @@
     * [KloudSec](https://kloudsec.com/github-pages/new)
     * Contact: [Steve Goh](https://github.com/nubela)
 
-# Original DNS
+# DNS
 
 | Type          | Host | IP             | Owner     | Status                       |
 | ------------- |:----:|:-------------- |:--------- | ----------------------------:|
